@@ -1,0 +1,12 @@
+
+SERVER LOG REPORT
+
+Total Lines: 20
+Total Words: 120
+Total Characters: 877
+
+INFO: 7
+WARNING: 7
+ERROR: 6
+
+Top 5 Words: [('2026-12-17', 20), ('server', 20), ('message', 20), ('10:00:00', 1), ('0', 1)]
